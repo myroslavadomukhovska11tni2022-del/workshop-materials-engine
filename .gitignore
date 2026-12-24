@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+docs/html/
+docs/latex/
+*.zip
