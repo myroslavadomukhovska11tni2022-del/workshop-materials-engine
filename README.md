@@ -1,2 +1,7 @@
 # Workshop Materials Engine
-Generated docs in html/index.html
+Навчальний інженерний модуль на Python для автоматизації розрахунків розкрою,
+нормативної площі, маси партій та собівартості виробів у межах дисциплін
+«Трудове навчання і технології» та «Інформатика».
+## Запуск юніт-тестів
+```bash
+python3 -m unittest -v test_materials_engine.py
